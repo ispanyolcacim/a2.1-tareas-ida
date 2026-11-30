@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A2.1 &#x2013; H6 23-24. Ders (2. KISIM)</title>
+<style>*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--c1:#fcedbe;--c2:#f6cf80;--c3:#f7c9d3;--c4:#ee84a8;--c5:#d35a75;--dark:#4a2535;--mid:#8a5060;--white:#fff;--green:#6aab7a;--red:#d97070;--r:14px}
+body{font-family:'Segoe UI',sans-serif;background:linear-gradient(160deg,#fff8f0,#fff5f8 60%,#fffde8);min-height:100vh;color:var(--dark)}
+.header{background:linear-gradient(135deg,var(--c4),var(--c5));padding:18px 20px 14px;text-align:center;box-shadow:0 4px 18px rgba(238,132,168,.4);position:relative;overflow:hidden}
+.header::before{content:'';position:absolute;inset:0;background:repeating-linear-gradient(45deg,transparent,transparent 14px,rgba(255,255,255,.1) 14px,rgba(255,255,255,.1) 15px)}
+.htag{display:inline-block;background:rgba(255,255,255,.35);border:1.5px solid rgba(255,255,255,.55);border-radius:20px;font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;padding:3px 14px;margin-bottom:8px;color:#fff;position:relative}
+.header h1{font-size:clamp(16px,4vw,23px);font-weight:800;color:#fff;position:relative}
+.header-sub{font-size:12px;color:rgba(255,255,255,.85);margin-top:4px;position:relative}
+.screen{display:none;animation:fi .3s ease}.screen.active{display:block}
+@keyframes fi{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+.nb{max-width:420px;margin:0 auto;padding:32px 20px;text-align:center}
+.nb h2{font-size:20px;color:var(--dark);margin-bottom:5px}
+.nb p{font-size:13px;color:var(--mid);margin-bottom:20px}
+.sel{width:100%;padding:13px 16px;font-size:15px;background:#fff;border:2px solid var(--c3);border-radius:var(--r);color:var(--dark);appearance:none;cursor:pointer;margin-bottom:14px;font-family:inherit}
+.sel:focus{outline:none;border-color:var(--c2)}
+.ib{background:#fff;border:1.5px solid var(--c3);border-radius:var(--r);padding:14px 16px;margin-bottom:18px;text-align:left;font-size:13px;line-height:1.75}
+.ibr{display:flex;align-items:flex-start;gap:9px;margin-bottom:5px}
+.ibd{width:8px;height:8px;border-radius:50%;background:var(--c2);flex-shrink:0;margin-top:5px}
+.ibh{height:1px;background:var(--c3);margin:9px 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:12px 24px;border:none;border-radius:var(--r);font-size:14px;font-weight:700;cursor:pointer;transition:all .2s;font-family:inherit}
+.bm{background:linear-gradient(135deg,var(--c4),var(--c5));color:#fff;box-shadow:0 4px 12px rgba(211,90,117,.35)}
+.bm:hover{transform:translateY(-2px)}
+.bg{background:linear-gradient(135deg,var(--c2),#e8b040);color:var(--dark);box-shadow:0 4px 12px rgba(246,207,128,.4)}
+.bg:hover{transform:translateY(-2px)}
+.bo{background:#fff;border:2px solid var(--c3);color:var(--dark)}
+.bo:hover{background:var(--c3)}
+.bs{padding:9px 18px;font-size:13px}
+.bf{width:100%}
+.btn:disabled{opacity:.35;cursor:not-allowed;transform:none!important}
+.qw{max-width:660px;margin:0 auto;padding:16px}
+.tb{display:flex;align-items:center;justify-content:space-between;background:#fff;border:1.5px solid var(--c3);border-radius:var(--r);padding:10px 16px;margin-bottom:12px;gap:8px;flex-wrap:wrap}
+.ts{font-size:12px;color:var(--mid);font-weight:600}
+.tsc{display:flex;gap:14px}
+.si{display:flex;align-items:center;gap:5px;font-size:13px;font-weight:700}
+.sok{color:var(--green)}.ser{color:var(--red)}
+.pgw{margin-bottom:14px}
+.pgb{height:7px;background:var(--c3);border-radius:4px;overflow:hidden}
+.pgf{height:100%;background:linear-gradient(90deg,var(--c4),var(--c2));border-radius:4px;transition:width .4s;width:0%}
+.pgi{display:flex;justify-content:space-between;font-size:11px;color:var(--mid);margin-top:3px}
+.sb{display:inline-flex;align-items:center;background:linear-gradient(90deg,var(--c4),var(--c5));border-radius:20px;padding:5px 14px;font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#fff;margin-bottom:10px;box-shadow:0 2px 8px rgba(211,90,117,.3)}
+.qc{background:#fff;border:1.5px solid var(--c3);border-radius:var(--r);overflow:hidden;box-shadow:0 3px 14px rgba(238,132,168,.15);margin-bottom:12px}
+.qh{padding:16px 18px 14px;border-bottom:1px solid var(--c3);display:flex;gap:12px;align-items:flex-start}
+.qn{background:linear-gradient(135deg,var(--c4),var(--c5));color:#fff;width:30px;height:30px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;flex-shrink:0;margin-top:1px}
+.qt{font-size:14.5px;line-height:1.65;flex:1;color:var(--dark);font-weight:500}
+.rb{background:var(--c1);border-left:3px solid var(--c2);border-radius:0 8px 8px 0;padding:12px 16px;margin:0 16px 12px;font-size:13px;line-height:1.9;color:var(--dark)}
+.trb{background:#f0f8ff;border-left:3px solid #85c1e9;border-radius:0 8px 8px 0;padding:10px 14px;margin:0 16px 10px;font-size:12px;line-height:1.75;color:#1a3a5c;font-style:italic}
+.trl{font-size:10px;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:#1a5276;margin-bottom:4px;font-style:normal}
+.qo{padding:12px 16px 14px;display:grid;gap:8px}
+.ob{display:flex;align-items:flex-start;gap:10px;padding:11px 14px;background:#fdf8fb;border:1.5px solid var(--c3);border-radius:10px;color:var(--dark);font-size:13.5px;line-height:1.5;cursor:pointer;text-align:left;width:100%;transition:all .18s;font-family:inherit}
+.ob:hover:not(:disabled){background:var(--c1);border-color:var(--c2);transform:translateX(4px)}
+.ob:disabled{cursor:default}
+.ol{background:var(--c3);color:var(--dark);border-radius:6px;width:24px;height:24px;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:800;flex-shrink:0}
+.ob.ok{background:#edfaf2;border-color:#8dcca0}
+.ob.ok .ol{background:var(--green);color:#fff}
+.ob.er{background:#fdf0f0;border-color:#e8a0a0}
+.ob.er .ol{background:var(--red);color:#fff}
+.ex{display:none;margin:0 16px 14px;background:var(--c1);border-left:3px solid var(--c2);border-radius:0 8px 8px 0;padding:11px 14px;font-size:13px;line-height:1.75;color:var(--mid)}
+.ex.show{display:block}
+.exl{font-size:10px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase;color:#9a6000;margin-bottom:4px}
+.nv{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:4px;margin-bottom:16px;flex-wrap:wrap}
+.nc{font-size:13px;color:var(--mid);font-weight:600;text-align:center;flex:1}
+.fb{position:sticky;bottom:0;background:rgba(255,248,250,.97);backdrop-filter:blur(10px);border-top:1.5px solid var(--c3);padding:11px 16px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;box-shadow:0 -4px 14px rgba(238,132,168,.18)}
+.fi{font-size:12px;color:var(--mid)}
+.fi strong{color:var(--dark);font-size:14px}
+.cfw{max-width:420px;margin:0 auto;padding:40px 20px;text-align:center}
+.cfw h2{font-size:22px;color:var(--dark);margin-bottom:8px}
+.cfw p{font-size:14px;color:var(--mid);margin-bottom:20px;line-height:1.6}
+.ns{background:rgba(211,90,117,.1);border:2px solid var(--c4);border-radius:var(--r);padding:14px 18px;margin-bottom:20px;font-size:14px;font-weight:700;color:var(--c5)}
+.rw{max-width:460px;margin:0 auto;padding:28px 20px;text-align:center}
+.rc{background:#fff;border:1.5px solid var(--c3);border-radius:20px;padding:28px 22px;margin-bottom:14px;box-shadow:0 6px 24px rgba(238,132,168,.2)}
+.re{font-size:50px;margin-bottom:10px}
+.rn{font-size:14px;color:var(--mid);margin-bottom:3px}
+.rt{font-size:16px;font-weight:700;color:var(--dark);margin-bottom:16px}
+.rbig{font-size:62px;font-weight:900;line-height:1;color:var(--dark)}
+.rbig span{font-size:24px;font-weight:400;color:var(--mid)}
+.rp{font-size:13px;color:var(--mid);margin-top:4px;margin-bottom:18px}
+.rst{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+.ri{background:linear-gradient(135deg,var(--c3),var(--c1));border:1px solid var(--c4);border-radius:12px;padding:11px 16px;min-width:76px;text-align:center}
+.ri .rnum{font-size:28px;font-weight:800;line-height:1}
+.ri .rl{font-size:11px;color:var(--mid);margin-top:3px}
+.rok .rnum{color:var(--green)}.rer .rnum{color:var(--red)}.rbl .rnum{color:#bbb}
+.bd{display:flex;flex-direction:column;gap:6px;margin-bottom:16px}
+.bdr{display:flex;justify-content:space-between;align-items:center;background:rgba(248,219,216,.2);border:1px solid var(--c3);border-radius:8px;padding:8px 14px;font-size:13px}
+.bdl{color:var(--mid)}.bds{font-weight:700;color:var(--dark)}
+.stb{display:inline-flex;align-items:center;gap:7px;padding:9px 20px;border-radius:50px;font-size:13px;font-weight:700;margin-bottom:14px}
+.stok{background:rgba(106,171,122,.15);border:1.5px solid rgba(106,171,122,.4);color:#3a7a4a}
+.ster{background:rgba(217,112,112,.15);border:1.5px solid rgba(217,112,112,.4);color:#a04040}
+.stpnd{background:rgba(246,207,128,.2);border:1.5px solid rgba(246,207,128,.5);color:#9a6000}
+.ra{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:6px}
+.notice-box{
+  background:linear-gradient(135deg,#fff9df,#fff2f6);
+  border:1.5px solid var(--c3);
+  border-left:5px solid var(--c4);
+  border-radius:var(--r);
+  padding:15px 16px;
+  margin:0 0 18px;
+  text-align:left;
+  font-size:13.5px;
+  line-height:1.75;
+  color:var(--dark);
+  box-shadow:0 3px 12px rgba(238,132,168,.12)
+}
+.notice-box p{margin:0 0 9px}
+.notice-box p:last-child{margin-bottom:0}
+.submit-top{
+  position:sticky;
+  top:0;
+  z-index:30;
+  background:rgba(255,248,250,.97);
+  backdrop-filter:blur(10px);
+  border:1.5px solid var(--c3);
+  border-radius:var(--r);
+  padding:10px 12px;
+  margin-bottom:12px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:10px;
+  box-shadow:0 4px 14px rgba(238,132,168,.18)
+}
+.submit-top .fi{margin:0}
+.result-note{
+  background:linear-gradient(135deg,#fff9df,#fff2f6);
+  border:1.5px solid var(--c3);
+  border-left:5px solid var(--c4);
+  border-radius:var(--r);
+  padding:16px;
+  margin:16px 0 4px;
+  text-align:left;
+  font-size:13.5px;
+  line-height:1.8;
+  color:var(--dark)
+}
+@media(max-width:520px){
+  .submit-top{flex-direction:column;align-items:stretch}
+  .submit-top .fi{text-align:center}
+  .submit-top .btn{width:100%}
+}</style>
+<script src="student-roster.js" defer></script>
+<link rel="stylesheet" href="a21-theme.css?v=20261103-palettes">
+
+<link rel="stylesheet" href="weekly-reminders.css?v=20261112">
+<script src="weekly-reminders.js?v=20261112" defer></script>
+</head>
+<body>
+
+<div class="header">
+<aside class="weekly-reminder" role="note" aria-labelledby="weekly-reminder-title" data-week="6" data-cover="sc-name">
+  <h2 class="weekly-reminder__title" id="weekly-reminder-title">📚 6. hafta hatırlatması</h2>
+  <p class="weekly-reminder__text">Bu ödevlerle birlikte altıncı haftayı geride bıraktık! 📖 <strong class="weekly-reminder__action">Şimdiye kadar eksik kalan ödevlerinizi tamamlamanızı rica ediyorum.</strong> İspanyolcayı duymak ve okumak bize kelimeler, kalıplar ve örnekler kazandırır; bunları kendi cümlelerimizde kullanmak ise ayrıca pratik ister. Ödevlerde yazdığınız, söylediğiniz ve yeniden kurduğunuz her cümle, öğrendiklerinizi günlük hayata taşımanıza yardımcı olur. 💬</p>
+</aside>
+
+  <div class="htag">6. Hafta &#xd6;devi &nbsp;|&nbsp; A2.1 (23-24. Ders) · 2. KISIM</div>
+  <h1>&#x1F1EA;&#x1F1F8; A2.1 &#x2013; H6 23-24. Ders (2. KISIM)</h1>
+  <div class="header-sub">50 soru &nbsp;&bull;&nbsp; 2 puan/soru &nbsp;&bull;&nbsp; 100 puan &nbsp;&bull;&nbsp; Indefinido, Imperfecto &amp; Perfecto &nbsp;&bull;&nbsp; @ispanyolcacim &nbsp;&bull;&nbsp; Profe Hazel</div>
+</div>
+
+<div class="screen active" id="sc-name">
+  <div class="nb">
+    <h2>&#x1F4DA; Ad&#x131;n&#x131;z&#x131; se&#xe7;in</h2>
+    <p>&#xd6;deve ba&#x15f;lamadan &#xf6;nce l&#xfc;tfen listeden ad&#x131;n&#x131;z&#x131; se&#xe7;in.</p>
+
+    <div class="notice-box">
+      <p><strong>📢 Sevgili arkadaşlar, bu testi çözmeden önce küçük bir hatırlatma yapmak istiyorum 🌸</strong></p>
+      <p>Eğer daha önceki haftalardan eksik veya tamamlanmamış ödeviniz varsa, lütfen en kısa sürede onları da tamamlamayı unutmayın 📚✨ Düzenli tekrar, İspanyolcanızın gelişimi için çok değerli! 💪🇪🇸</p>
+      <p><strong>Şimdi bol şans, keyifli çalışmalar! 🍀😊</strong></p>
+    </div>
+
+    <select class="sel" id="name-sel"><option value="">-- Adınızı Seçin --</option>
+      <option>Aysen Gurkan</option><option>Birce Suzen</option><option>Ecem Sukas</option><option>Elif Bozkurt Alvurdu</option><option>Elif Ozgur Atli</option><option>Elif Safak</option><option>Emel Kanburoglu</option><option>Gulce Eyibilir</option><option>Kubra Cam</option><option>Leyla Gulyurt</option><option>Meryem Ozbek</option><option>Seher Ercin</option><option>Serra Sancakli Isik</option><option>Yasemin Kurtulus Tunc</option><option>Zeynep Geylan</option><option>Zeynep Ozay</option><option>Zeynep Oztaskin</option></select>
+    <div class="ib">
+      <div class="ibr"><div class="ibd"></div><span><strong>1–10:</strong> İspanyolca → Türkçe çeviri</span></div>
+      <div class="ibr"><div class="ibd"></div><span><strong>11–30:</strong> Türkçe → İspanyolca çeviri</span></div>
+      <div class="ibr"><div class="ibd"></div><span><strong>31–50:</strong> Kelime bilgisi cloze test</span></div>
+      <div class="ibh"></div>
+      <div class="ibr"><div class="ibd" style="background:var(--c4)"></div><span><strong>50 soru &times; 2 puan = 100 puan</strong></span></div>
+    </div>
+    <button class="btn bm bf" onclick="startQuiz()">&#x25b6; Ba&#x15f;la</button>
+  </div>
+</div>
+
+<div class="screen" id="sc-quiz">
+  <div class="qw">
+    <div class="submit-top">
+      <div class="fi"><strong id="fin-ans">0</strong> / 50 yan&#x131;tland&#x131;</div>
+      <button class="btn bg" onclick="goConfirm()">&#x2714; &#xd6;devi Teslim Et</button>
+    </div>
+    <div class="tb">
+      <div class="ts" id="top-st">&#x2014;</div>
+      <div class="tsc">
+        <div class="si sok">&#x2713; <span id="sc-ok">0</span></div>
+        <div class="si ser">&#x2717; <span id="sc-er">0</span></div>
+      </div>
+    </div>
+    <div class="pgw">
+      <div class="pgb"><div class="pgf" id="pgf"></div></div>
+      <div class="pgi"><span id="pg-sec">&#x2014;</span><span>Soru <span id="pg-cur">1</span> / 50</span></div>
+    </div>
+    <div id="q-area"></div>
+    <div class="nv">
+      <button class="btn bo bs" id="btn-prev" onclick="nav(-1)">&#x2190; Geri</button>
+      <div class="nc" id="nav-ctr">1 / 50</div>
+      <button class="btn bm bs" id="btn-next" onclick="nav(1)">&#x130;leri &#x2192;</button>
+    </div>
+  </div>
+</div>
+
+<div class="screen" id="sc-confirm">
+  <div class="cfw">
+    <div style="font-size:48px;margin-bottom:12px">&#x1F4CB;</div>
+    <h2>&#xd6;devi Teslim Et</h2>
+    <div class="ns">&#x26a0;&#xfe0f; &#xd6;DEV&#x130;N&#x130;Z HEN&#xdc;Z TESL&#x130;M ED&#x130;LMED&#x130;</div>
+    <p>Teslim etmeden &#xf6;nce listeden ad&#x131;n&#x131;z&#x131; se&#xe7;in ve onaylay&#x131;n.</p>
+    <select class="sel" id="cf-sel" style="margin-bottom:16px"><option value="">-- Adınızı Seçin --</option>
+      <option>Aysen Gurkan</option><option>Birce Suzen</option><option>Ecem Sukas</option><option>Elif Bozkurt Alvurdu</option><option>Elif Ozgur Atli</option><option>Elif Safak</option><option>Emel Kanburoglu</option><option>Gulce Eyibilir</option><option>Kubra Cam</option><option>Leyla Gulyurt</option><option>Meryem Ozbek</option><option>Seher Ercin</option><option>Serra Sancakli Isik</option><option>Yasemin Kurtulus Tunc</option><option>Zeynep Geylan</option><option>Zeynep Ozay</option><option>Zeynep Oztaskin</option></select>
+    <button class="btn bg bf" id="cf-btn" onclick="confirmSubmit()">&#x2714; Evet, Teslim Et</button>
+  </div>
+</div>
+
+<div class="screen" id="sc-result">
+  <div class="rw">
+    <div class="rc">
+      <div class="re">&#x1F1EA;&#x1F1F8;</div>
+      <div class="rn" id="rs-name">&#x2014;</div>
+      <div class="rt">A2.1 &middot; H6 &#x2013; 23-24. Ders (2. KISIM)</div>
+      <div class="rbig" id="rs-score">0<span>/100</span></div>
+      <div class="rp" id="rs-pct"></div>
+      <div class="bd">
+        <div class="bdr"><span class="bdl">1–10 · İspanyolca → Türkçe çeviri</span><span class="bds" id="br1">0 / 20</span></div>
+        <div class="bdr"><span class="bdl">11–30 · Türkçe → İspanyolca çeviri</span><span class="bds" id="br2">0 / 40</span></div>
+        <div class="bdr"><span class="bdl">31–50 · Kelime bilgisi cloze test</span><span class="bds" id="br3">0 / 40</span></div>
+      </div>
+      <div class="rst">
+        <div class="ri rok"><div class="rnum" id="rs-c">0</div><div class="rl">Do&#x11f;ru</div></div>
+        <div class="ri rer"><div class="rnum" id="rs-w">0</div><div class="rl">Yanl&#x131;&#x15f;</div></div>
+        <div class="ri rbl"><div class="rnum" id="rs-b">0</div><div class="rl">Bo&#x15f;</div></div>
+      </div>
+      <div class="stb stpnd" id="rs-status">&#x23f3; Kaydediliyor&#x2026;</div>
+
+      <div class="result-note">
+        <strong>🌟 6. haftayı bitirdik, şimdi 7. haftaya geçiyoruz!</strong><br><br>
+        Bu aşamada önceki haftalardan <strong>eksik veya tamamlanmamış ödev bırakmamanız çok önemli.</strong>
+        Derste aldığınız <strong>inputun outputa dönüşmesi</strong>; yani gördüğünüz, okuduğunuz ve öğrendiğiniz İspanyolcayı
+        kendi cümlelerinizde aktif biçimde kullanabilmeniz için düzenli tekrar ve üretim yapmanız gerekir. 📚✍️🇪🇸
+        <br><br>
+        Her ödev bu sürecin bir parçasıdır. Eksik kalan bir çalışma, öğrendiğiniz bilgiyi aktif kullanıma dönüştürme sürecinde
+        bir basamağın eksik kalması demektir. Bu yüzden varsa eksik çalışmalarınızı lütfen en kısa sürede tamamlayın;
+        <strong>7. haftaya mümkün olduğunca eksiksiz geçelim.</strong> 💪✨
+      </div>
+    </div>
+    <div class="ra"><button class="btn bo" onclick="goName()">&#x1F504; Yeniden Ba&#x15f;la</button></div>
+  </div>
+</div>
+
+<script>
+const ASU='https://script.google.com/macros/s/AKfycbw-BwEhVOhO6GkkQHNWJA8LQLMkEGwNCtJ3BXSqik1RnzqZLl4a_a3HmYEoIlJAgY4Wkg/exec';
+const SID='1wziyxdRdIGL7OEq4yRib0i_CaCWJGI14fwDyMKB4abw';
+const SHN='A2.1';
+const TCL='H6 – 23-24.Ders (2. KISIM)';
+const LTR=['A','B','C','D'];
+const QS=[{"id":1,"q":"El director ha felicitado a los alumnos que participaron en el proyecto, porque antes tenían muchas dudas y finalmente presentaron un trabajo excelente.","opts":["Müdür, projeye katılmayan öğrencileri kutladı çünkü eskiden hiçbir şüpheleri yoktu.","Müdür öğrencileri eleştirdi çünkü sonunda kötü bir çalışma sundular.","Müdür projeye katılan öğrencileri kutladı, çünkü eskiden çok şüpheleri vardı ve sonunda mükemmel bir çalışma sundular.","Müdür, öğrencilerin eskiden projeyi sunduğunu ve şimdi şüphe duyduğunu söyledi."],"ans":2,"exp":"“Ha felicitado” pretérito perfectodur; müdürün yaptığı kutlama bugünü ilgilendiren yakın geçmiş eylemidir. “Participaron en el proyecto” projeye katılma tamamlanmış olaydır; indefinido kullanılır. “Antes tenían muchas dudas” geçmişteki duygu/durumdur; imperfecto gerekir. “Finalmente presentaron” sonuçta tamamlanan sunma eylemidir. C seçeneği tüm anlamları doğru aktarır."},{"id":2,"q":"Aunque el viaje fue largo y antes nos preocupaba la distancia, hemos disfrutado mucho de la experiencia y queremos repetirla.","opts":["Yolculuk kısa olduğu için mesafe bizi hiç endişelendirmiyordu ve deneyimden hoşlanmadık.","Yolculuk uzun değildi, fakat daha önce mesafeden korktuğumuz için gitmedik.","Yolculuk uzun sürdü ve artık bu deneyimi unutmak istiyoruz.","Yolculuk uzun olmasına ve eskiden mesafe bizi endişelendirmesine rağmen, deneyimden çok keyif aldık ve onu tekrarlamak istiyoruz."],"ans":3,"exp":"“Fue largo” yolculuk tamamlanmış bir bütün olarak değerlendirildiği için indefinidodur. “Antes nos preocupaba la distancia” geçmişte süreklilik gösteren endişe durumudur; imperfecto kullanılır. “Hemos disfrutado” deneyimin bugüne bağlı sonucunu anlatır; pretérito perfectotur. “Aunque” zıtlık bağlacıdır: uzun ve endişe verici olmasına rağmen keyif alındı. D seçeneği doğru çeviridir."},{"id":3,"q":"Mi hermano ha encontrado el reloj que perdió cuando éramos niños y que mi abuelo siempre llevaba en el bolsillo.","opts":["Kardeşim, çocukken hiç kaybolmayan ve dedemin hiç takmadığı saati bulamadı.","Kardeşim, dedemin cebinde taşıdığı saati bugün kaybetti.","Çocukken dedemin cebinde taşıdığı saati kardeşim sakladı.","Kardeşim, çocukken kaybettiği ve dedemin her zaman cebinde taşıdığı saati buldu."],"ans":3,"exp":"“Ha encontrado” pretérito perfectodur; saatin bulunması yakın geçmiş ve bugünkü sonuçla ilgilidir. “Perdió” belirli bir geçmişte tamamlanan kaybetme eylemidir; indefinidodur. “Cuando éramos niños” çocukluk dönemini anlatır; imperfecto kullanılır. “Mi abuelo siempre llevaba” geçmişte tekrar eden alışkanlık veya sürekli kullanım anlamı verir. D seçeneği tüm anlamı doğru taşır."},{"id":4,"q":"Cuando llegué a la entrevista, la recepcionista hablaba por teléfono, pero después me recibió amablemente y el director ya ha leído mi currículum.","opts":["Görüşmeye vardığımda resepsiyon görevlisi telefonda konuşmadı, sonra beni kötü karşıladı.","Görüşmeye vardığımda resepsiyon görevlisi telefonda konuşuyordu, fakat sonra beni nazikçe karşıladı ve müdür özgeçmişimi çoktan okudu.","Görüşmeye varmadım çünkü resepsiyon görevlisi telefonla konuşuyordu.","Müdür özgeçmişimi okumadığı için resepsiyon görevlisi beni kabul etmedi."],"ans":1,"exp":"“Cuando llegué” belirli bir varış anıdır; indefinido ile “vardığımda” çevrilir. “La recepcionista hablaba” o anda devam eden eylemdir; imperfecto ile “konuşuyordu” denir. “Me recibió” sonrasında tamamlanmış karşılama eylemidir. “Ya ha leído” pretérito perfectotur; müdürün özgeçmişi okumuş olmasının bugünkü görüşmeyle ilişkisi vardır. B seçeneği doğrudur."},{"id":5,"q":"Nunca he olvidado aquella tarde porque llovía mucho, perdí el autobús y una desconocida me ayudó a llegar a casa.","opts":["O öğleden sonrayı hiç unutmadım çünkü çok yağmur yağıyordu, otobüsü kaçırdım ve tanımadığım bir kadın eve ulaşmama yardım etti.","O öğleden sonrayı unuttum çünkü hava güzeldi ve otobüse zamanında bindim.","Yağmur yağmadığı için tanımadığım biri bana yardım etmedi.","Eve ulaşamadım çünkü otobüsü kaçırmadım ve kimseyi görmedim."],"ans":0,"exp":"“Nunca he olvidado” pretérito perfectotur; geçmişte yaşanan olayın bugüne kadar unutulmadığını anlatır. “Llovía mucho” o öğleden sonraki hava durumudur; imperfecto kullanılır. “Perdí el autobús” ve “me ayudó” belirli olaylardır; indefinido gerekir. A seçeneği hem olayları hem de zamanların anlamını doğru verir."},{"id":6,"q":"El año pasado cambiamos de oficina porque la anterior era demasiado pequeña, y desde entonces hemos trabajado con más comodidad.","opts":["Geçen yıl ofis değiştirmedik çünkü eski ofis çok büyüktü.","Eski ofis küçük olduğu hâlde orada daha rahat çalışıyorduk.","Geçen yıl ofis değiştirdik çünkü önceki ofis çok küçüktü ve o zamandan beri daha rahat çalıştık.","Bu yıl ofis değiştireceğiz çünkü rahat çalışmıyoruz."],"ans":2,"exp":"“El año pasado cambiamos” belirli bir yılda tamamlanan ofis değiştirme eylemidir; indefinidodur. “La anterior era demasiado pequeña” eski ofisin fiziksel özelliği/tasviridir; imperfecto kullanılır. “Desde entonces hemos trabajado” o zamandan bugüne süren çalışma durumudur; pretérito perfecto ile verilir. C seçeneği doğru çeviridir."},{"id":7,"q":"Aunque antes no me interesaban los documentales, ayer vi uno sobre el océano y hoy he buscado más información sobre el tema.","opts":["Belgeseller eskiden ilgimi çok çekiyordu, bu yüzden dün okyanus hakkında hiçbir şey izlemedim.","Dün okyanus hakkında bilgi aradım ama bugün belgesel izlemek istemedim.","Eskiden belgeseller ilgimi çekmese de, dün okyanus hakkında bir belgesel izledim ve bugün konu hakkında daha fazla bilgi aradım.","Belgeselleri her zaman severdim, ama dün izlediğim belgeseli bugün unuttum."],"ans":2,"exp":"“Antes no me interesaban” geçmişteki ilgi durumunu anlatır; imperfecto gerekir. “Ayer vi” dün tamamlanmış izleme eylemidir; indefinidodur. “Hoy he buscado” bugün gerçekleştiği ve bugüne bağlı olduğu için pretérito perfectotur. “Aunque” zıtlık verir: Eskiden ilgisini çekmemesine rağmen dün izledi ve bugün araştırdı. C seçeneği doğru anlamı verir."},{"id":8,"q":"Mi prima ha empezado a estudiar español porque cuando viajó a Valencia no entendía bien a la gente y se sintió un poco perdida.","opts":["Kuzenim İspanyolca öğrenmeye başladı çünkü Valencia’ya gittiğinde insanları iyi anlamıyordu ve kendini biraz kaybolmuş hissetti.","Kuzenim İspanyolca öğrenmeyi bıraktı çünkü Valencia’da herkes onu çok iyi anlıyordu.","Valencia’ya hiç gitmediği için İspanyolca öğrenmek istemedi.","Kuzenim eskiden İspanyolca biliyordu ama şimdi tamamen unuttu."],"ans":0,"exp":"“Ha empezado” pretérito perfectotur; yakın geçmişte başlayan ve hâlâ bugünü ilgilendiren bir süreçtir. “Cuando viajó a Valencia” belirli bir seyahat olayıdır; indefinido kullanılır. “No entendía bien” o seyahat sırasında devam eden anlama güçlüğüdür; imperfecto gerekir. “Se sintió” belirli durumda yaşanan tamamlanmış duygu tepkisidir; indefinidodur. A seçeneği doğru çeviridir."},{"id":9,"q":"Hemos vuelto al restaurante donde celebramos nuestro aniversario, porque antes íbamos allí cada viernes y nos traía muchos recuerdos.","opts":["Her cuma gittiğimiz restoranı kapattık çünkü bize hiçbir şey hatırlatmıyordu.","Yıldönümümüzü kutlamadığımız restorana döndük çünkü oraya hiç gitmezdik.","Restorana dönmedik çünkü eskiden oraya çok sık giderdik.","Yıldönümümüzü kutladığımız restorana geri döndük, çünkü eskiden her cuma oraya giderdik ve bize birçok anı getiriyordu."],"ans":3,"exp":"“Hemos vuelto” pretérito perfectodur; geri dönüşün bugüne bağlı etkisini anlatır. “Celebramos nuestro aniversario” yıldönümünü orada kutlama olayı tamamlanmış belirli bir olaydır; indefinidodur. “Antes íbamos allí cada viernes” geçmişte tekrar eden alışkanlıktır; imperfecto kullanılır. “Nos traía muchos recuerdos” geçmişte sürekli duygu/hatıra etkisi verir. D seçeneği doğru anlamı verir."},{"id":10,"q":"Cuando conocí a Elena, ella trabajaba en una biblioteca, pero este año ha abierto su propia librería y está muy ilusionada.","opts":["Elena’yı tanıdığımda kütüphanede çalışmıyordu, ama bu yıl kitapçısını kapattı.","Elena’yı tanıdığımda bir kütüphanede çalışıyordu, fakat bu yıl kendi kitapçısını açtı ve çok heyecanlı.","Elena’yı bu yıl tanıdım ve o zamandan beri kütüphanede çalışmayı bıraktı.","Elena eskiden kitapçı işletiyordu ama şimdi kütüphanede çalışıyor."],"ans":1,"exp":"“Cuando conocí a Elena” belirli bir tanışma anıdır; indefinido kullanılır. “Ella trabajaba en una biblioteca” o dönemdeki çalışma durumu olduğu için imperfectotur. “Este año ha abierto” bu yıl gerçekleşmiş ve bugünü etkileyen eylemdir; pretérito perfecto kullanılır. “Está muy ilusionada” şu anki duygusudur. B seçeneği doğru çeviridir. BÖLÜM 4 61-80 | Türkçeden İspanyolcaya Çeviri"},{"id":11,"q":"Çocukken her yaz sahile giderdik, ama geçen yıl dağlara gittik ve bu yıl oraya tekrar dönmeye karar verdik.","opts":["Cuando éramos niños, íbamos a la playa cada verano, pero el año pasado fuimos a la montaña y este año hemos decidido volver allí.","Cuando fuimos niños, hemos ido a la playa cada verano, pero el año pasado íbamos a la montaña y este año decidimos volver allí.","Cuando éramos niños, fuimos a la playa cada verano, pero el año pasado íbamos a la montaña y este año hemos vuelto allí.","Cuando somos niños, íbamos a la playa cada verano, pero el año pasado hemos ido a la montaña y este año decidimos volver."],"ans":0,"exp":"“Çocukken” için cuando éramos niños gerekir; çocukluk dönemi arka plan olduğu için imperfecto kullanılır. “Her yaz sahile giderdik” tekrar eden geçmiş alışkanlıktır: íbamos. “Geçen yıl dağlara gittik” belirli zamanda tamamlanmış eylemdir: fuimos. “Bu yıl karar verdik” hâlâ devam eden bu yıl bağlamında hemos decidido ile verilir. A seçeneği üç zamanı da doğru kullanır."},{"id":12,"q":"Annem eskiden çok çalışıyordu, 2018’de kendi işini kurdu ve son yıllarda birçok yeni müşteri kazandı.","opts":["Mi madre trabajó mucho antes, fundaba su propio negocio en 2018 y ha ganado muchos clientes nuevos en los últimos años.","Mi madre trabajaba mucho antes, fundó su propio negocio en 2018 y ha ganado muchos clientes nuevos en los últimos años.","Mi madre ha trabajado mucho antes, fundó su propio negocio en 2018 y ganaba muchos clientes nuevos en los últimos años.","Mi madre trabajaba mucho antes, ha fundado su propio negocio en 2018 y ganó muchos clientes nuevos en los últimos años."],"ans":1,"exp":"“Eskiden çok çalışıyordu” geçmişte süreklilik gösteren durumdur: trabajaba. “2018’de kendi işini kurdu” belirli yıl olduğu için indefinido gerekir: fundó. “Son yıllarda birçok müşteri kazandı” bugüne uzanan bir zaman dilimi olduğu için pretérito perfecto kullanılır: ha ganado. B seçeneği doğru zaman uyumunu verir."},{"id":13,"q":"Dün kardeşimin daha önce anlattığı hikâyeyi hatırladım ve bugün ona mesaj yazdım çünkü eskiden onu yeterince dinlemiyordum.","opts":["Ayer recordaba la historia que mi hermano ha contado antes y hoy le escribí porque antes no lo escuché bastante.","Ayer he recordado la historia que mi hermano contaba antes y hoy le escribía porque antes no lo escuchaba bastante.","Ayer recordé la historia que mi hermano había contado antes y hoy le he escrito porque antes no lo escuchaba bastante.","Ayer recuerdo la historia que mi hermano contó antes y hoy le escribí porque antes no lo he escuchado bastante."],"ans":2,"exp":"“Dün hatırladım” belirli geçmiş zaman olduğu için recordé gerekir. “Daha önce anlattığı” olay, hatırlama anından daha önce olduğu için había contado uygundur. “Bugün ona mesaj yazdım” bugün bağlamında le he escrito ile verilir. “Eskiden onu yeterince dinlemiyordum” sürekli geçmiş davranıştır: no lo escuchaba bastante. C seçeneği zaman ilişkilerini doğru verir."},{"id":14,"q":"Biz müzeye vardığımızda rehber konuşuyordu, sonra bize eski bir tablo gösterdi ve bu hafta o tablo hakkında çok şey okuduk.","opts":["Cuando hemos llegado al museo, la guía habló, después nos mostraba un cuadro antiguo y esta semana leímos mucho sobre ese cuadro.","Cuando llegábamos al museo, la guía habló, después nos mostró un cuadro antiguo y esta semana hemos leído mucho.","Cuando llegamos al museo, la guía habló, después nos mostraba un cuadro antiguo y esta semana hemos leído mucho sobre ese cuadro.","Cuando llegamos al museo, la guía hablaba, después nos mostró un cuadro antiguo y esta semana hemos leído mucho sobre ese cuadro."],"ans":3,"exp":"“Müzeye vardığımızda” belirli varış anıdır: cuando llegamos. “Rehber konuşuyordu” o anda devam eden eylemdir: hablaba. “Sonra gösterdi” tamamlanmış sonraki eylemdir: mostró. “Bu hafta okuduk” bugüne bağlı yakın geçmiş zaman dilimidir: hemos leído. D seçeneği doğru cevaptır."},{"id":15,"q":"Eskiden bu mahallede herkes birbirini tanırdı, fakat geçen yıl birçok aile taşındı ve son aylarda ortam çok değişti.","opts":["Antes todos se conocieron en este barrio, pero el año pasado muchas familias se mudaban y en los últimos meses el ambiente cambió mucho.","Antes todos se han conocido en este barrio, pero el año pasado muchas familias se mudaron y en los últimos meses el ambiente cambiaba mucho.","Antes todos se conocían en este barrio, pero el año pasado muchas familias se han mudado y en los últimos meses el ambiente cambió mucho.","Antes todos se conocían en este barrio, pero el año pasado muchas familias se mudaron y en los últimos meses el ambiente ha cambiado mucho."],"ans":3,"exp":"“Eskiden herkes birbirini tanırdı” geçmişteki genel durumdur: se conocían. “Geçen yıl birçok aile taşındı” belirli geçmiş zaman olduğu için se mudaron gerekir. “Son aylarda ortam değişti” son aylardan bugüne etkisi süren değişimdir: ha cambiado. D seçeneği hem zamanları hem de anlamı doğru verir."},{"id":16,"q":"Öğretmenimiz bu hafta bize eskiden yaptığımız hataları açıkladı ve son sınavda daha dikkatli olduğumuzu söyledi.","opts":["Nuestra profesora nos explicó esta semana los errores que hicimos antes y dijo que éramos más cuidadosos en el último examen.","Nuestra profesora nos ha explicado esta semana los errores que hemos hecho antes y decía que fuimos más cuidadosos en el último examen.","Nuestra profesora nos ha explicado esta semana los errores que cometíamos antes y dijo que fuimos más cuidadosos en el último examen.","Nuestra profesora explicaba esta semana los errores que cometimos antes y ha dicho que éramos más cuidadosos en el último examen."],"ans":2,"exp":"“Bu hafta açıkladı” hâlâ içinde bulunulan zaman dilimi olduğu için nos ha explicado esta semana uygundur. “Eskiden yaptığımız hatalar” tekrar eden geçmiş hatalar anlamındadır: cometíamos antes. “Söyledi” belirli bir açıklama eylemi olarak dijo olabilir. “Son sınavda daha dikkatli olduk” belirli sınavdaki tamamlanmış performanstır: fuimos más cuidadosos. C seçeneği doğrudur."},{"id":17,"q":"Büyükbabam gençken çok seyahat ederdi, 1970’te ilk kez Madrid’e gitti ve bu yıl bize o yolculuğun fotoğraflarını gösterdi.","opts":["Mi abuelo viajó mucho cuando era joven, fue a Madrid por primera vez en 1970 y este año nos mostraba las fotos de ese viaje.","Mi abuelo viajaba mucho cuando era joven, fue a Madrid por primera vez en 1970 y este año nos ha mostrado las fotos de ese viaje.","Mi abuelo ha viajado mucho cuando era joven, iba a Madrid por primera vez en 1970 y este año nos mostró las fotos.","Mi abuelo viajaba mucho cuando fue joven, ha ido a Madrid en 1970 y este año nos ha mostrado las fotos."],"ans":1,"exp":"“Gençken çok seyahat ederdi” geçmiş alışkanlığıdır: viajaba mucho cuando era joven. “1970’te ilk kez Madrid’e gitti” belirli yıl olduğu için fue kullanılır. “Bu yıl bize fotoğrafları gösterdi” bu yıl hâlâ geçerli zaman dilimi olduğundan nos ha mostrado doğrudur. B seçeneği üç zamanı doğru kullanır."},{"id":18,"q":"Dün eski okulumu ziyaret ettim; sınıflar eskiden daha küçüktü ama son yıllarda okul çok gelişti.","opts":["Ayer visité mi antiguo colegio; las aulas eran más pequeñas antes, pero en los últimos años el colegio ha mejorado mucho.","Ayer he visitado mi antiguo colegio; las aulas fueron más pequeñas antes, pero en los últimos años el colegio mejoraba mucho.","Ayer visitaba mi antiguo colegio; las aulas eran más pequeñas antes, pero en los últimos años el colegio mejoró mucho.","Ayer visité mi antiguo colegio; las aulas han sido más pequeñas antes, pero el colegio mejoraba en los últimos años."],"ans":0,"exp":"“Dün ziyaret ettim” belirli geçmiş zaman olduğu için visité gerekir. “Sınıflar eskiden daha küçüktü” fiziksel tasvir ve geçmiş durumdur: eran más pequeñas antes. “Son yıllarda okul çok gelişti” bugüne uzanan zaman dilimidir: ha mejorado mucho. A seçeneği doğru çeviridir."},{"id":19,"q":"Arkadaşım eskiden çok utangaçtı, fakat geçen ay önemli bir sunum yaptı ve bu deneyimden sonra daha özgüvenli oldu.","opts":["Mi amigo era muy tímido antes, pero el mes pasado hizo una presentación importante y después de esta experiencia se ha vuelto más seguro.","Mi amigo fue muy tímido antes, pero el mes pasado hacía una presentación importante y se volvía más seguro.","Mi amigo ha sido muy tímido antes, pero el mes pasado ha hecho una presentación importante y se volvió más seguro.","Mi amigo era muy tímido antes, pero el mes pasado ha hecho una presentación y antes se volvió más seguro."],"ans":0,"exp":"“Eskiden çok utangaçtı” kişilik/durum tasviridir: era muy tímido antes. “Geçen ay sunum yaptı” belirli zamanda tamamlanmış eylemdir: hizo una presentación. “Bu deneyimden sonra daha özgüvenli oldu” bugüne etkisi olan değişim olarak se ha vuelto más seguro verilebilir. A seçeneği anlamı ve zamanları doğru verir."},{"id":20,"q":"Ben çocukken annem her gece bana hikâye anlatırdı, ama dün ben ona kendi yazdığım bir hikâyeyi okudum ve bugün bunu tekrar düşündüm.","opts":["Cuando era niño, mi madre me contó cuentos cada noche, pero ayer le leía una historia que he escrito y hoy lo pensé otra vez.","Cuando fui niño, mi madre me contaba cuentos cada noche, pero ayer leí una historia y hoy lo he pensado.","Cuando era niño, mi madre me ha contado cuentos cada noche, pero ayer le leí una historia que escribía y hoy lo pensé.","Cuando era niño, mi madre me contaba cuentos cada noche, pero ayer le leí una historia que había escrito y hoy lo he pensado otra vez."],"ans":3,"exp":"“Ben çocukken” için cuando era niño gerekir. “Her gece bana hikâye anlatırdı” geçmiş alışkanlığıdır: me contaba cuentos cada noche. “Dün ona okudum” belirli geçmiş eylemidir: ayer le leí. “Kendi yazdığım bir hikâye” okuma anından önce yazılmış olduğu için que había escrito uygundur. “Bugün bunu tekrar düşündüm” bugün bağlamında lo he pensado ile verilir. D seçeneği doğru cevaptır."},{"id":21,"q":"Patronumuz bize bu sabah projenin iyi gittiğini söyledi, çünkü geçen hafta çok çalıştık ve eskiden yaptığımız hataları tekrarlamadık.","opts":["Nuestro jefe nos decía esta mañana que el proyecto iba bien porque la semana pasada hemos trabajado mucho y no repetíamos los errores.","Nuestro jefe nos ha dicho esta mañana que el proyecto va bien porque la semana pasada trabajamos mucho y no repetimos los errores que cometíamos antes.","Nuestro jefe nos dijo esta mañana que el proyecto iba bien porque la semana pasada trabajábamos mucho y no hemos repetido los errores.","Nuestro jefe nos ha dicho esta mañana que el proyecto fue bien porque la semana pasada hemos trabajado y no repetíamos los errores de antes."],"ans":1,"exp":"“Bu sabah söyledi” aynı gün içindeki yakın geçmiş olduğu için nos ha dicho esta mañana uygundur. “Projenin iyi gittiğini” şu anki durum olarak va bien denebilir. “Geçen hafta çok çalıştık” belirli kapanmış zaman dilimi olduğu için trabajamos kullanılır. “Eskiden yaptığımız hatalar” tekrar eden geçmiş hatalar olduğundan cometíamos antes gerekir. “Tekrarlamadık” geçen haftaki tamamlanmış sonuçtur: no repetimos. B seçeneği doğrudur."},{"id":22,"q":"Biz o restorana eskiden sık sık giderdik, sonra 2020’de kapandı ve bu ay yeniden açıldığını öğrendik.","opts":["Íbamos a ese restaurante a menudo antes, luego ha cerrado en 2020 y este mes supimos que abría otra vez.","Fuimos a ese restaurante a menudo antes, luego cerraba en 2020 y este mes hemos sabido que ha abierto otra vez.","Íbamos a ese restaurante a menudo antes, luego cerró en 2020 y este mes hemos sabido que ha abierto otra vez.","Hemos ido a ese restaurante antes, luego cerró en 2020 y este mes sabíamos que abría."],"ans":2,"exp":"“Eskiden sık sık giderdik” geçmiş alışkanlığıdır: íbamos a menudo antes. “2020’de kapandı” belirli yılda tamamlanmış olaydır: cerró en 2020. “Bu ay öğrendik” bu ay hâlâ devam eden zaman dilimi olduğu için hemos sabido kullanılır. “Yeniden açıldığını” yakın geçmiş sonucu olarak ha abierto otra vez doğrudur. C seçeneği doğru çeviridir."},{"id":23,"q":"Kız kardeşim üniversitedeyken çok stresliydi, fakat geçen yıl mezun oldu ve son zamanlarda daha sakin hissettiğini söyledi.","opts":["Mi hermana estuvo muy estresada cuando estudió en la universidad, pero el año pasado se graduaba y últimamente ha dicho que se sintió más tranquila.","Mi hermana era muy estresada cuando estaba en la universidad, pero el año pasado se ha graduado y últimamente decía que se siente tranquila.","Mi hermana estaba muy estresada cuando estaba en la universidad, pero el año pasado se graduó y últimamente ha dicho que se siente más tranquila.","Mi hermana ha estado muy estresada cuando estaba en la universidad, pero el año pasado se graduó y últimamente dijo que se sentía más tranquila."],"ans":2,"exp":"“Üniversitedeyken çok stresliydi” geçmişteki ruh hâli ve dönemdir: estaba muy estresada cuando estaba en la universidad. “Geçen yıl mezun oldu” belirli kapanmış zaman olduğu için se graduó gerekir. “Son zamanlarda söyledi” bugüne bağlı yakın geçmiş olarak últimamente ha dicho kullanılır. “Daha sakin hissettiğini” şu anki durum olarak se siente más tranquila verilir. C seçeneği doğrudur."},{"id":24,"q":"Öğrencilerim eskiden bu üç zamanı karıştırıyordu, ama dün çok zor bir test çözdüler ve bugün sonuçları birlikte inceledik.","opts":["Mis estudiantes confundían antes estos tres tiempos, pero ayer hicieron un examen muy difícil y hoy hemos revisado los resultados juntos.","Mis estudiantes confundieron antes estos tres tiempos, pero ayer hacían un examen difícil y hoy revisamos los resultados.","Mis estudiantes han confundido antes estos tres tiempos, pero ayer han hecho un examen difícil y hoy revisábamos los resultados.","Mis estudiantes confundían estos tiempos, pero ayer han hecho un examen y hoy revisamos los resultados juntos."],"ans":0,"exp":"“Eskiden karıştırıyordu” geçmişte tekrar eden durumdur: confundían antes. “Dün test çözdüler” belirli geçmiş zaman olduğu için hicieron kullanılır. “Bugün sonuçları inceledik” bugün bağlamında hemos revisado uygundur. A seçeneği üç zamanı doğru ve doğal şekilde kullanır."},{"id":25,"q":"Ben bu hafta eski fotoğrafları buldum; onları görünce çocukken yaşadığımız evi hatırladım.","opts":["Esta semana encontré las fotos antiguas; al verlas, recordaba la casa donde hemos vivido de niños.","Esta semana he encontrado las fotos antiguas; al verlas, he recordado la casa donde vivimos de niños.","Esta semana encontraba las fotos antiguas; al verlas, recordé la casa donde vivíamos de niños.","Esta semana he encontrado las fotos antiguas; al verlas, recordé la casa donde vivíamos cuando éramos niños."],"ans":3,"exp":"“Bu hafta buldum” bu hafta hâlâ devam eden zaman dilimi olduğu için he encontrado. “Onları görünce hatırladım” fotoğrafları görme sonucu oluşan tamamlanmış zihinsel eylem olarak recordé uygundur. “Çocukken yaşadığımız ev” geçmişteki yaşam durumu ve çocukluk dönemi olduğu için vivíamos cuando éramos niños gerekir. D seçeneği en doğru ve doğal çeviridir."},{"id":26,"q":"Otel çok küçüktü ama geçen yaz orada harika insanlar tanıdık ve bu yıl onlardan bazılarıyla tekrar görüştük.","opts":["El hotel fue muy pequeño, pero el verano pasado conocíamos a gente maravillosa allí y este año volvimos a ver a algunos.","El hotel era muy pequeño, pero el verano pasado conocimos a gente maravillosa allí y este año hemos vuelto a ver a algunos de ellos.","El hotel ha sido muy pequeño, pero el verano pasado hemos conocido a gente maravillosa y este año veíamos a algunos.","El hotel era muy pequeño, pero el verano pasado conocíamos a gente maravillosa y este año vimos a algunos."],"ans":1,"exp":"“Otel çok küçüktü” fiziksel tasvirdir: era muy pequeño. “Geçen yaz insanlar tanıdık” belirli geçmiş zamanda tamamlanmış tanışma eylemidir: conocimos. “Bu yıl tekrar görüştük” bu yıl bugüne bağlı zaman dilimi olduğu için hemos vuelto a ver kullanılır. B seçeneği doğru cevaptır."},{"id":27,"q":"María eskiden şehir hayatını sevmiyordu, fakat 2021’de Madrid’e taşındı ve son iki yılda fikri tamamen değişti.","opts":["María no amó la vida urbana antes, pero en 2021 se mudaba a Madrid y en los últimos dos años su opinión cambió completamente.","María no amaba la vida urbana antes, pero en 2021 se mudó a Madrid y en los últimos dos años su opinión ha cambiado completamente.","María no ha amado la vida urbana antes, pero en 2021 se ha mudado a Madrid y su opinión cambiaba.","María no amaba la vida urbana antes, pero en 2021 se ha mudado a Madrid y en los últimos dos años cambió su opinión."],"ans":1,"exp":"“Eskiden sevmiyordu” sürekli geçmiş duygu/durumdur: no amaba. “2021’de Madrid’e taşındı” belirli yıl olduğu için se mudó gerekir. “Son iki yılda fikri değişti” bugüne uzanan zaman dilimi olduğundan ha cambiado kullanılır. B seçeneği doğru çeviridir."},{"id":28,"q":"Biz dün öğretmenimizin önerdiği filmi izledik; film eskiden anlamadığımız bir konuyu daha açık hâle getirdi.","opts":["Ayer veíamos la película que nuestra profesora ha recomendado; la película hacía más claro un tema que no entendimos antes.","Ayer hemos visto la película que nuestra profesora recomendaba; la película ha hecho claro un tema que no entendíamos antes.","Ayer vimos la película que nuestra profesora ha recomendado; la película hacía más claro un tema que no entendimos antes.","Ayer vimos la película que nuestra profesora había recomendado; la película ha aclarado un tema que antes no entendíamos."],"ans":3,"exp":"“Dün izledik” belirli geçmiş zaman olduğu için vimos. “Öğretmenimizin önerdiği film” izleme anından önce önerilmiş olduğu için había recomendado uygundur. “Film konuyu açık hâle getirdi” etkisi bugüne bağlı olarak ha aclaradoşeklinde verilebilir. “Eskiden anlamadığımız” sürekli geçmiş durumdur: antes no entendíamos. D seçeneği en doğru çeviridir."},{"id":29,"q":"Babam gençken bisikletle işe giderdi, geçen ay eski bisikletini tamir etti ve bu hafta yeniden kullanmaya başladı.","opts":["Mi padre iba al trabajo en bicicleta cuando era joven, el mes pasado reparó su vieja bicicleta y esta semana ha empezado a usarla de nuevo.","Mi padre fue al trabajo en bicicleta cuando era joven, el mes pasado reparaba su vieja bicicleta y esta semana empezó a usarla.","Mi padre iba al trabajo en bicicleta cuando fue joven, el mes pasado ha reparado su bicicleta y esta semana la usaba.","Mi padre ha ido al trabajo en bicicleta cuando era joven, el mes pasado reparó su bicicleta y esta semana empezaba a usarla."],"ans":0,"exp":"“Gençken bisikletle işe giderdi” geçmiş alışkanlığıdır: iba al trabajo en bicicleta cuando era joven. “Geçen ay tamir etti” belirli kapanmış zaman dilimi olduğu için reparó gerekir. “Bu hafta kullanmaya başladı” bu hafta bağlamında ha empezado kullanılır. A seçeneği doğru cevaptır."},{"id":30,"q":"Biz çocukken evimizde internet yoktu, 2010’da ilk bilgisayarımızı aldık ve bugüne kadar teknolojiye çok alıştık.","opts":["Cuando fuimos niños, no había internet en casa, comprábamos nuestro primer ordenador en 2010 y nos acostumbramos mucho a la tecnología.","Cuando éramos niños, no hubo internet en casa, hemos comprado nuestro primer ordenador en 2010 y nos acostumbrábamos a la tecnología.","Cuando éramos niños, no había internet en casa, compramos nuestro primer ordenador en 2010 y nos hemos acostumbrado mucho a la tecnología.","Cuando éramos niños, no había internet en casa, comprábamos nuestro primer ordenador en 2010 y nos hemos acostumbrado."],"ans":2,"exp":"“Çocukken” için cuando éramos niños kullanılır. “Evimizde internet yoktu” geçmişteki varlık/yokluk durumudur: no había internet. “2010’da ilk bilgisayarımızı aldık” belirli yılda tamamlanmış olaydır: compramos. “Bugüne kadar teknolojiye alıştık” geçmişten bugüne süren sonuçtur: nos hemos acostumbrado. C seçeneği doğru cevaptır. BÖLÜM 5 81-100 | Kelime Bilgisi Cloze Test Bu bölümde boşluklar gramer değil, kelime bilgisi ölçer. Ancak her paragrafta yine pretérito perfecto + indefinido + imperfecto üçlüsü bulunur."},{"id":31,"q":"Cuando éramos niños, mi hermana y yo pasábamos las tardes en la casa de mis abuelos. Allí había un ambiente muy tranquilo y siempre olía a pan recién hecho. El verano pasado volvimos a esa casa después de muchos años. Aunque el edificio estaba más viejo, la cocina seguía igual. Esta semana hemos hablado de vender algunos muebles, pero nadie quiere tocar la mesa grande. Para nosotros, esa mesa no es solo un objeto; es un símbolo de nuestra ___. En ella comíamos, estudiábamos y celebrábamos cumpleaños.","opts":["velocidad","mentira","infancia","frontera"],"ans":2,"exp":"Boşluk gramer değil, anlam bilgisi ölçer. Paragrafta çocukluk, büyükanne-büyükbaba evi, eski mutfak, masa etrafında yemek yemek ve doğum günü kutlamak anlatılıyor. Bu bağlamda masa “çocukluğumuzun sembolü”dür. Bu yüzden doğru kelime infancia yani “çocukluk”tur. Metinde “éramos”, “pasábamos”, “había”, “olía” imperfecto; “volvimos” indefinido; “hemos hablado” pretérito perfectotur. Ancak boşlukta zaman değil kelime anlamı ölçülmektedir."},{"id":32,"q":"El año pasado hice un curso de fotografía porque antes no sabía usar bien una cámara. Al principio todas mis fotos salían oscuras o movidas. El profesor nos explicó que mirar con atención era más importante que tener una cámara cara. Desde entonces he practicado mucho en la calle. Antes pasaba por los edificios sin observarlos, pero ahora veo detalles en puertas, ventanas y sombras. Ayer tomé una foto sencilla de una señora leyendo en un banco. La imagen no era espectacular, pero transmitía mucha ___.","opts":["calma","deuda","prisa","amenaza"],"ans":0,"exp":"Fotoğrafta bankta kitap okuyan bir kadın var ve görüntü “spektaküler değil ama bir duygu iletiyor.” Böyle bir sahne için en uygun kelime calma yani “sakinlik”tir. “Deuda” borç, “prisa” acele, “amenaza” tehdit anlamına gelir ve bağlama uymaz. Metinde “no sabía”, “salían”, “era”, “transmitía” imperfecto; “hice”, “explicó”, “tomé” indefinido; “he practicado” pretérito perfectotur. Boşluk kelime seçimi ölçer."},{"id":33,"q":"Cuando trabajaba en una oficina pequeña, pensaba que la rutina era algo negativo. Cada día hacía las mismas tareas y hablaba con las mismas personas. En 2020 cambié de empleo y empecé a viajar mucho por trabajo. Al principio me pareció emocionante, pero después me sentí agotado. Este año he entendido que una vida estable también puede tener valor. Ahora echo de menos llegar a casa a la misma hora y preparar la cena sin correr. Antes confundía rutina con aburrimiento, pero ahora la relaciono con ___.","opts":["ruido","castigo","accidente","equilibrio"],"ans":3,"exp":"Paragrafta kişi eskiden rutini olumsuz görüyordu, sonra çok seyahat edince yoruldu ve istikrarın değerini anladı. Son cümlede rutini artık “denge” ile ilişkilendirdiği anlamı çıkar. Bu nedenle doğru kelime equilibrio yani “denge”dir. “Ruido” gürültü, “castigo” ceza, “accidente” kaza demektir. Metinde “trabajaba”, “pensaba”, “hacía”, “hablaba”, “confundía” imperfecto; “cambié”, “empecé”, “me pareció”, “me sentí” indefinido; “he entendido” pretérito perfectotur."},{"id":34,"q":"Mi amiga Clara ha cambiado mucho desde que empezó a vivir sola. Antes dependía de sus padres para casi todo y le daba miedo tomar decisiones. El mes pasado tuvo que resolver un problema con el contrato de alquiler. Llamó al propietario, revisó los documentos y pidió ayuda cuando no entendía una cláusula. Al final consiguió solucionar la situación sin que sus padres intervinieran. Esta semana me ha dicho que se siente más segura. Para ella, aquel problema fue una prueba de ___.","opts":["decoración","autonomía","temperatura","mentira"],"ans":1,"exp":"Clara eskiden ailesine bağımlıydı, karar almaktan korkuyordu; kira kontratı sorununu kendi başına çözünce daha güvenli hissetti. Bu bağlamda doğru kelime autonomía yani “özerklik / kendi kendine yetebilme”dir. “Decoración”, “temperatura”, “mentira” bağlama uymaz. Metinde “dependía”, “daba”, “entendía” imperfecto; “empezó”, “tuvo”, “llamó”, “revisó”, “pidió”, “consiguió”, “fue” indefinido; “ha cambiado”, “ha dicho” pretérito perfectotur."},{"id":35,"q":"Cuando mi abuelo era joven, escribía cartas a mano porque no existían los mensajes instantáneos. En 1972 conoció a mi abuela durante una fiesta del barrio. Después de aquel día, le escribió una carta cada semana durante meses. Hace poco hemos encontrado algunas de esas cartas en una caja. El papel estaba amarillo, pero las palabras seguían siendo muy claras. Mi abuela las leyó en silencio y sonrió. Para la familia, esas cartas tienen un enorme valor ___.","opts":["comercial","sentimental","eléctrico","deportivo"],"ans":1,"exp":"Aile büyüklerinin gençlikte yazdığı mektuplar bulunuyor ve büyükanne onları okuyunca duygulanıyor. Bu tür nesnelerin değeri para ya da teknik özellik değil, sentimental yani “duygusal” değerdir. “Comercial”, “eléctrico”, “deportivo” bağlama uymaz. Metinde “era”, “escribía”, “existían”, “estaba”, “seguían” imperfecto; “conoció”, “escribió”, “leyó”, “sonrió” indefinido; “hemos encontrado” pretérito perfectotur."},{"id":36,"q":"Durante años, Marta evitaba hablar en público porque creía que todos iban a juzgarla. El año pasado, su profesora la animó a participar en una pequeña presentación. Marta se preparó mucho, aunque estaba nerviosa. Cuando terminó, sus compañeros la aplaudieron con sinceridad. Desde entonces ha participado en varias actividades parecidas. Esta semana incluso ha presentado un proyecto delante de toda la clase. Marta dice que cada experiencia le ha dado más ___.","opts":["silencio","enfermedad","descuento","confianza"],"ans":3,"exp":"Marta önce konuşmaktan kaçınıyor, yargılanmaktan korkuyordu; sonra sunum yaptı ve artık daha rahat sunum yapıyor. Bu gelişimin sonucunda kazanılan şey confianza yani “güven / özgüven”dir. “Silencio”, “enfermedad”, “descuento” anlamsal olarak uygun değildir. Metinde “evitaba”, “creía”, “iba”, “estaba” imperfecto; “animó”, “se preparó”, “terminó”, “aplaudieron” indefinido; “ha participado”, “ha presentado”, “ha dado” pretérito perfectotur."},{"id":37,"q":"Antes, mi barrio era muy silencioso y casi no había lugares para reunirse. En 2019, el ayuntamiento construyó una plaza con bancos, árboles y una pequeña fuente. Al principio algunos vecinos pensaban que nadie la usaría. Sin embargo, pronto los niños empezaron a jugar allí y los mayores comenzaron a sentarse por la tarde. Este año se han organizado conciertos y mercados pequeños en la plaza. Ahora todos dicen que ese espacio ha mejorado la ___ del barrio.","opts":["contraseña","herida","convivencia","maleta"],"ans":2,"exp":"Meydan insanların buluştuğu, çocukların oynadığı, yaşlıların oturduğu ve etkinliklerin düzenlendiği bir alan olmuş. Bu durum mahallenin convivenciasını yani “birlikte yaşama / sosyal uyum”unu geliştirmiştir. “Contraseña” şifre, “herida” yara, “maleta” valizdir. Metinde “era”, “había”, “pensaban” imperfecto; “construyó”, “empezaron”, “comenzaron” indefinido; “se han organizado”, “ha mejorado” pretérito perfectotur."},{"id":38,"q":"Cuando estudiábamos para el examen final, todos estábamos cansados y un poco preocupados. La profesora nos recomendó dividir el trabajo en partes pequeñas. Al principio no creíamos que esa estrategia funcionara. Sin embargo, la semana pasada organizamos un calendario y cumplimos casi todas las tareas. Esta semana hemos repasado los temas con más tranquilidad. Ahora entendemos que una buena ___ puede reducir mucho el estrés.","opts":["planificación","tormenta","pobreza","distancia"],"ans":0,"exp":"Paragrafta çalışma sürecini küçük parçalara bölmek, takvim hazırlamak ve görevleri yerine getirmek anlatılıyor. Bu bağlamda stres azaltan şey planificación yani “planlama”dır. “Tormenta” fırtına, “pobreza” yoksulluk, “distancia” mesafe anlamına gelir. Metinde “estudiábamos”, “estábamos”, “creíamos” imperfecto; “recomendó”, “organizamos”, “cumplimos” indefinido; “hemos repasado” pretérito perfectotur."},{"id":39,"q":"El verano pasado viajé con mis primos a una isla pequeña. Antes pensaba que unas vacaciones perfectas necesitaban hoteles grandes y muchas actividades. Sin embargo, allí vivíamos con sencillez, caminábamos mucho y hablábamos durante horas. Un día perdimos el último autobús y tuvimos que volver andando al alojamiento. Aunque estábamos cansados, vimos una puesta de sol inolvidable. Desde entonces he pensado muchas veces en aquel momento. Aprendí que la ___ no siempre depende del lujo.","opts":["felicidad","frontera","herramienta","queja"],"ans":0,"exp":"Metinde lüks oteller olmadan, basit bir tatilde mutlu olma deneyimi anlatılıyor. Son cümlede “lüks her zaman ___ belirlemez” anlamı vardır. Doğru kelime felicidad yani “mutluluk”tur. “Frontera” sınır, “herramienta” araç, “queja” şikâyet demektir. Metinde “pensaba”, “necesitaban”, “vivíamos”, “caminábamos”, “hablábamos”, “estábamos” imperfecto; “viajé”, “perdimos”, “tuvimos”, “vimos”, “aprendí” indefinido; “he pensado” pretérito perfectotur."},{"id":40,"q":"Sergio ha trabajado muchos años como camarero. Cuando empezó, le costaba entender a los clientes extranjeros porque hablaban rápido. En 2018 decidió estudiar inglés por las noches. Al principio estaba agotado después del trabajo, pero no abandonó. Poco a poco empezó a comunicarse mejor. Este año ha atendido a muchos turistas sin pedir ayuda a sus compañeros. Para Sergio, aprender idiomas ha sido una herramienta de ___ profesional.","opts":["ruido","receta","crecimiento","sospecha"],"ans":2,"exp":"Sergio dil öğrenerek işinde daha bağımsız ve başarılı hâle geliyor. Bu nedenle doğru kelime crecimiento profesionalyani “mesleki gelişim”dir. “Ruido” gürültü, “receta” tarif, “sospecha” şüphe anlamına gelir. Metinde “le costaba”, “hablaban”, “estaba” imperfecto; “decidió”, “empezó”, “abandonó” indefinido; “ha trabajado”, “ha atendido”, “ha sido” pretérito perfectotur."},{"id":41,"q":"Cuando éramos adolescentes, mi grupo de amigos se reunía todos los viernes en la misma plaza. Hablábamos de música, de planes imposibles y de viajes que nunca hacíamos. En 2016, cada uno se mudó a una ciudad diferente. Durante un tiempo casi no nos vimos. Sin embargo, este año hemos creado un grupo para organizar un encuentro. Ayer compramos los billetes y todos nos sentimos emocionados. Aunque la vida ha cambiado, queremos conservar esa vieja ___.","opts":["factura","amistad","salida","velocidad"],"ans":1,"exp":"Paragraf eski arkadaş grubunu, gençlikteki buluşmaları ve yıllar sonra yeniden görüşme isteğini anlatıyor. Korunmak istenen şey amistad yani “arkadaşlık”tır. “Factura” fatura, “salida” çıkış, “velocidad” hız anlamına gelir. Metinde “éramos”, “se reunía”, “hablábamos”, “hacíamos” imperfecto; “se mudó”, “compramos”, “nos sentimos” indefinido; “hemos creado”, “ha cambiado” pretérito perfectotur."},{"id":42,"q":"Antes no me gustaba pedir ayuda porque pensaba que hacerlo mostraba debilidad. El mes pasado tuve un problema serio con un informe del trabajo. Intenté resolverlo solo, pero cada vez estaba más confundido. Finalmente hablé con una compañera que tenía más experiencia. Ella revisó el documento conmigo y me explicó los errores con paciencia. Esta semana he terminado otro informe sin tanto miedo. He entendido que pedir ayuda también puede ser una señal de ___.","opts":["vergüenza","desorden","castigo","madurez"],"ans":3,"exp":"Kişi eskiden yardım istemeyi zayıflık sanıyordu, ama deneyimden sonra yardım istemenin olumlu bir şey olduğunu anlıyor. Bu bağlamda doğru kelime madurez yani “olgunluk”tur. “Vergüenza” utanç, “desorden” düzensizlik, “castigo” ceza anlamına gelir. Metinde “gustaba”, “pensaba”, “mostraba”, “estaba”, “tenía” imperfecto; “tuve”, “intenté”, “hablé”, “revisó”, “explicó” indefinido; “he terminado”, “he entendido” pretérito perfectotur."},{"id":43,"q":"Mi padre siempre decía que reparar objetos era mejor que comprar cosas nuevas. Cuando yo era niño, no entendía esa idea y prefería estrenar todo. Un día se rompió una silla antigua de la cocina. Mi padre no la tiró; la arregló con paciencia y me explicó cada paso. Hace poco he reparado yo mismo una mesa pequeña de mi casa. Mientras trabajaba, recordaba aquella tarde con mi padre. Ahora comprendo que reparar también es una forma de ___.","opts":["prisa","amenaza","olvido","respeto"],"ans":3,"exp":"Metinde eşyaları atmak yerine tamir etmek, emeğe ve geçmişe değer vermek olarak sunuluyor. Bu bağlamda “tamir etmek de bir ___ biçimidir” cümlesini en iyi tamamlayan kelime respeto yani “saygı”dır. “Prisa” acele, “amenaza” tehdit, “olvido” unutma anlamına gelir. Metinde “decía”, “era”, “entendía”, “prefería”, “trabajaba”, “recordaba” imperfecto; “se rompió”, “tiró”, “arregló”, “explicó” indefinido; “he reparado” pretérito perfectotur."},{"id":44,"q":"Cuando Laura llegó a la empresa, no conocía a nadie y todo le parecía difícil. El primer día cometió un error en un correo importante. Pensó que su jefe iba a enfadarse, pero él le explicó el problema con tranquilidad. Desde entonces Laura ha aprendido a revisar mejor su trabajo. También ha preguntado más cuando tenía dudas. Esta semana ha ayudado a una compañera nueva que estaba en la misma situación. Laura sabe que un buen ambiente laboral necesita ___.","opts":["paciencia","frontera","accidente","oscuridad"],"ans":0,"exp":"Paragrafta hata yapan kişiye sakin davranmak, açıklamak ve yeni çalışanlara yardım etmek anlatılıyor. İyi bir iş ortamı için gereken şey paciencia yani “sabır”dır. “Frontera” sınır, “accidente” kaza, “oscuridad” karanlık demektir. Metinde “conocía”, “parecía”, “iba”, “tenía”, “estaba” imperfecto; “llegó”, “cometió”, “pensó”, “explicó” indefinido; “ha aprendido”, “ha preguntado”, “ha ayudado” pretérito perfectotur."},{"id":45,"q":"Hace años, mi madre guardaba todas las recetas en una libreta azul. La libreta estaba llena de manchas de aceite y notas escritas a mano. Cuando nos mudamos, la perdimos y todos pensamos que había desaparecido para siempre. Esta semana, mientras ordenábamos el trastero, mi hermano la encontró dentro de una caja vieja. Mi madre la abrió con mucho cuidado y leyó una receta de su abuela. Para ella, aquella libreta no era solo un cuaderno, sino una parte de nuestra ___ familiar.","opts":["velocidad","herramienta","memoria","excusa"],"ans":2,"exp":"Eski tarif defteri, aile büyüklerinden kalan tarifler ve anılarla bağlantılıdır. Bu yüzden doğru kelime memoria familiaryani “aile hafızası”dır. “Velocidad” hız, “herramienta” araç, “excusa” bahane demektir. Metinde “guardaba”, “estaba”, “ordenábamos”, “era” imperfecto; “nos mudamos”, “perdimos”, “pensamos”, “encontró”, “abrió”, “leyó” indefinido; “esta semana” bağlamı içinde eylem yakın geçmiş etkisi taşır, ayrıca metnin genelinde bugüne bağlanan hatırlama vardır. Doğru cevap C’dir."},{"id":46,"q":"Cuando estudiaba en otra ciudad, echaba mucho de menos la comida de casa. Al principio compraba platos preparados porque no sabía cocinar. Un día llamé a mi abuela y ella me explicó cómo preparar una sopa sencilla. La hice con muchos errores, pero el sabor me recordó mi infancia. Desde entonces he cocinado esa sopa muchas veces. También he aprendido otras recetas familiares. Para mí, cocinar se ha convertido en una forma de mantener la ___ con mi familia.","opts":["tormenta","conexión","factura","enfermedad"],"ans":1,"exp":"Kişi başka şehirdeyken aile yemeklerini özlüyor, büyükannesinden tarif öğreniyor ve yemek yapmak aileyle bağ kurma biçimine dönüşüyor. Bu yüzden doğru kelime conexión yani “bağlantı / bağ”dır. “Tormenta”, “factura”, “enfermedad” bağlama uymaz. Metinde “estudiaba”, “echaba”, “compraba”, “sabía” imperfecto; “llamé”, “explicó”, “hice”, “recordó” indefinido; “he cocinado”, “he aprendido”, “se ha convertido” pretérito perfectotur."},{"id":47,"q":"Antes, Daniel gastaba dinero sin pensar demasiado. Compraba cosas pequeñas todos los días y luego no entendía por qué nunca ahorraba. El año pasado tuvo que pagar una reparación cara del coche. Como no tenía suficiente dinero, pidió ayuda a su hermana. Aquella situación le dio mucha vergüenza. Desde entonces ha anotado todos sus gastos y ha aprendido a distinguir entre deseo y necesidad. Ahora dice que la ___ económica también se aprende.","opts":["decoración","responsabilidad","maleta","rapidez"],"ans":1,"exp":"Metin para harcama alışkanlığı, borçlanma ve sonrasında giderleri kaydetme üzerinden ekonomik bilinç kazanmayı anlatıyor. Doğru kelime responsabilidad económica yani “ekonomik sorumluluk”tur. “Decoración”, “maleta”, “rapidez” bağlama uymaz. Metinde “gastaba”, “compraba”, “entendía”, “ahorraba”, “tenía” imperfecto; “tuvo”, “pidió”, “dio” indefinido; “ha anotado”, “ha aprendido” pretérito perfectotur."},{"id":48,"q":"Mi profesora de español siempre decía que equivocarse era parte del aprendizaje. Al principio yo no la creía y me sentía fatal cuando cometía errores. En el último examen escribí varias frases incorrectas, pero después las corregí con atención. Esta semana he vuelto a revisar esas frases y ahora las entiendo mucho mejor. Antes veía el error como un fracaso. Ahora lo veo como una ___ para mejorar.","opts":["amenaza","frontera","oportunidad","mentira"],"ans":2,"exp":"Metnin ana fikri hatanın öğrenme sürecinin bir parçası olmasıdır. Kişi eskiden hatayı başarısızlık görürken artık gelişmek için bir fırsat olarak görüyor. Bu yüzden doğru kelime oportunidad yani “fırsat”tır. “Amenaza” tehdit, “frontera” sınır, “mentira” yalan demektir. Metinde “decía”, “era”, “creía”, “me sentía”, “cometía”, “veía” imperfecto; “escribí”, “corregí” indefinido; “he vuelto”, “entiendo” ile bugünkü farkındalık bağlantısı vardır. Doğru cevap C’dir."},{"id":49,"q":"Cuando trabajaba en una librería, me gustaba observar qué tipo de libros elegía cada cliente. Un día entró una niña que buscaba un regalo para su padre. No tenía mucho dinero, pero quería algo especial. Le recomendé un libro de cuentos cortos. Ayer, muchos años después, esa niña volvió a la librería y me dijo que su padre todavía conservaba aquel libro. Esta semana he pensado mucho en esa historia. A veces un gesto pequeño puede dejar una ___ profunda.","opts":["huella","receta","deuda","queja"],"ans":0,"exp":"Küçük bir kitap önerisi yıllar sonra hâlâ hatırlanıyor ve değer taşıyor. “Derin bir ___ bırakmak” ifadesinde en uygun kelime huelladır; Türkçede “iz” anlamına gelir. “Receta” tarif, “deuda” borç, “queja” şikâyettir. Metinde “trabajaba”, “gustaba”, “elegía”, “buscaba”, “tenía”, “quería”, “conservaba” imperfecto; “entró”, “recomendé”, “volvió”, “dijo” indefinido; “he pensado” pretérito perfectotur."},{"id":50,"q":"Antes, los estudiantes de mi clase tenían miedo de escribir textos largos en español. Pensaban que necesitaban conocer todas las palabras para expresarse bien. El mes pasado hicimos una actividad diferente: cada estudiante escribió una historia usando palabras sencillas. Mientras escribían, descubrían que podían comunicar ideas complejas con recursos limitados. Esta semana hemos leído algunos textos en voz alta. Muchos se han sorprendido al escuchar sus propias historias. Ahora entienden que la ___ no depende solo del número de palabras, sino de cómo se usan.","opts":["temperatura","mentira","frontera","expresión"],"ans":3,"exp":"Paragraf öğrencilerin uzun metin yazma korkusundan, basit kelimelerle karmaşık fikirleri ifade edebilmelerine geçişini anlatıyor. Son cümlede “___ sadece kelime sayısına değil, kelimelerin nasıl kullanıldığına bağlıdır” deniyor. Burada doğru kelime expresión yani “ifade / ifade etme becerisi”dir. “Temperatura”, “mentira”, “frontera” bağlama uymaz. Metinde “tenían”, “pensaban”, “necesitaban”, “escribían”, “descubrían” imperfecto; “hicimos”, “escribió” indefinido; “hemos leído”, “se han sorprendido” pretérito perfectotur. Doğru cevap D’dir."}];
+
+let student='',answers={},cur=0;
+
+function show(id){document.querySelectorAll('.screen').forEach(s=>s.classList.remove('active'));document.getElementById('sc-'+id).classList.add('active');window.scrollTo(0,0);}
+
+function startQuiz(){
+  const s=document.getElementById('name-sel');
+  if(!s.value){alert('L\u00fctfen ad\u0131n\u0131z\u0131 se\u00e7in!');return;}
+  student=s.value;answers={};cur=0;
+  document.getElementById('top-st').textContent=student;
+  show('quiz');render();
+}
+
+function secLabel(id){
+  if(id<=10)return "1. Bölüm · İspanyolca → Türkçe çeviri";
+  if(id<=30)return "2. Bölüm · Türkçe → İspanyolca çeviri";
+  if(id<=50)return "3. Bölüm · Kelime bilgisi cloze test";
+  return '';
+}
+
+function render(){
+  const q=QS[cur];
+  const done=Object.keys(answers).length;
+  document.getElementById('pgf').style.width=(done/50*100)+'%';
+  document.getElementById('pg-sec').textContent=secLabel(q.id);
+  document.getElementById('pg-cur').textContent=cur+1;
+  document.getElementById('nav-ctr').textContent=(cur+1)+' / 50';
+  document.getElementById('fin-ans').textContent=done;
+  document.getElementById('btn-prev').disabled=(cur===0);
+  const bn=document.getElementById('btn-next');
+  if(cur===49){bn.textContent='\u2714 Teslim Et';bn.className='btn bg bs';bn.onclick=goConfirm;}
+  else{bn.textContent='\u0130leri \u2192';bn.className='btn bm bs';bn.onclick=()=>nav(1);}
+  const ua=answers[q.id];
+  const qText=q.q.replace(/___+/g,'<span style="color:var(--c5);font-weight:800">______</span>');
+  let h='<div class="sb">'+secLabel(q.id)+'</div><div class="qc">';
+  h+='<div class="qh"><div class="qn">'+q.id+'</div><div class="qt">'+qText+'</div></div>';
+  h+='<div class="qo">';
+  q.opts.forEach((o,i)=>{
+    let c='ob';
+    if(ua!==undefined){if(i===q.ans)c+=' ok';if(i===ua&&ua!==q.ans)c+=' er';}
+    h+='<button class="'+c+'" '+(ua!==undefined?'disabled':'')+' onclick="pick('+q.id+','+i+')"><span class="ol">'+LTR[i]+'</span><span>'+o+'</span></button>';
+  });
+  h+='</div>';
+  h+='<div class="ex '+(ua!==undefined?'show':'')+'"><div class="exl">\ud83d\udca1 A\u00e7\u0131klama</div>'+q.exp+'</div>';
+  h+='</div>';
+  document.getElementById('q-area').innerHTML=h;
+  let ok=0,er=0;
+  QS.forEach(qq=>{const a=answers[qq.id];if(a===undefined)return;if(a===qq.ans)ok++;else er++;});
+  document.getElementById('sc-ok').textContent=ok;
+  document.getElementById('sc-er').textContent=er;
+}
+
+function nav(d){cur=Math.max(0,Math.min(49,cur+d));render();}
+function pick(qid,i){if(answers[qid]!==undefined)return;answers[qid]=i;render();}
+function goConfirm(){document.getElementById('cf-sel').value=student;show('confirm');}
+
+function confirmSubmit(){
+  try{
+    const s=document.getElementById('cf-sel');
+    if(!s||!s.value){alert('L\u00fctfen ad\u0131n\u0131z\u0131 se\u00e7in!');return;}
+    student=s.value;
+    const b=document.getElementById('cf-btn');
+    if(b){b.disabled=true;b.textContent='\u23f3 Kaydediliyor\u2026';}
+    doSubmit();
+  }catch(e){
+    const b=document.getElementById('cf-btn');
+    if(b){b.disabled=false;b.textContent='\u2714 Evet, Teslim Et';}
+    alert('Hata: '+e.message);
+  }
+}
+
+function doSubmit(){
+  let ok=0,er=0,bl=0;
+  const ranges=[[1,10],[11,30],[31,50]];
+  const counts=ranges.map(()=>0);
+  QS.forEach(q=>{
+    const a=answers[q.id];
+    if(a===undefined){bl++;return;}
+    if(a===q.ans){ok++;const k=ranges.findIndex(([lo,hi])=>q.id>=lo&&q.id<=hi);if(k>=0)counts[k]++;}
+    else er++;
+  });
+  const score=ok*2;
+  document.getElementById('rs-name').textContent=student;
+  document.getElementById('rs-score').innerHTML=score+'<span>/100</span>';
+  document.getElementById('rs-pct').textContent='%'+score+' başarı';
+  document.getElementById('rs-c').textContent=ok;
+  document.getElementById('rs-w').textContent=er;
+  document.getElementById('rs-b').textContent=bl;
+  ranges.forEach(([lo,hi],i)=>document.getElementById('br'+(i+1)).textContent=(counts[i]*2)+' / '+((hi-lo+1)*2));
+  show('result');
+  saveSheets(student,score,ok,er,bl);
+}
+
+async function saveSheets(nm,score,ok,er,bl){
+  const el=document.getElementById('rs-status');
+  try{
+    const n=new Date();
+    const dd=String(n.getDate()).padStart(2,'0'),mm=String(n.getMonth()+1).padStart(2,'0'),yy=n.getFullYear();
+    const hh=String(n.getHours()).padStart(2,'0'),mi=String(n.getMinutes()).padStart(2,'0'),ss=String(n.getSeconds()).padStart(2,'0');
+    const fmt='\u2705 '+score+'/100\n\u2713'+ok+' \u2717'+er+'\n'+dd+'.'+mm+'.'+yy+'\n'+hh+':'+mi+':'+ss;
+    await fetch(ASU,{method:'POST',mode:'no-cors',headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({spreadsheetId:SID,sheetName:SHN,studentName:nm,taskColumn:TCL,score,correct:ok,wrong:er,blank:bl,formatted:fmt})});
+    el.className='stb stok';el.textContent='\u2705 \u00d6dev ba\u015far\u0131yla kaydedildi!';
+  }catch(e){
+    el.className='stb ster';el.textContent='\u26a0\ufe0f Kaydedilemedi \u2014 Profeye bildirin';
+  }
+}
+
+function goName(){answers={};cur=0;document.getElementById('name-sel').value='';show('name');}
+</script>
+</body>
+</html>
