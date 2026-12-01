@@ -10,6 +10,7 @@
 | A2.1 · 15+16 | [Etkinliği aç](https://ispanyolcacim.github.io/a2.1-tareas-ida/15-16-ders-ici-ispanyolcacim-a21.html) | [15-16-ders-ici-ispanyolcacim-a21.html](15-16-ders-ici-ispanyolcacim-a21.html) |
 | A2.1 · 21+22 | [Etkinliği aç](https://ispanyolcacim.github.io/a2.1-tareas-ida/21-22-ders-ici-ispanyolcacim-a21.html) | [21-22-ders-ici-ispanyolcacim-a21.html](21-22-ders-ici-ispanyolcacim-a21.html) |
 | A2.1 · 23+24 | [Etkinliği aç](https://ispanyolcacim.github.io/a2.1-tareas-ida/23-24-ders-ici-ispanyolcacim-a21.html) | [23-24-ders-ici-ispanyolcacim-a21.html](23-24-ders-ici-ispanyolcacim-a21.html) |
+| A2.1 · 29+30 | [Etkinliği aç](https://ispanyolcacim.github.io/a2.1-tareas-ida/29-30-ders-ici-ispanyolcacim-a21.html) | [29-30-ders-ici-ispanyolcacim-a21.html](29-30-ders-ici-ispanyolcacim-a21.html) |
 
 Dosya adı düzeni: `DD-DD-ders-ici-ispanyolcacim-a21.html`. Ders numaraları iki basamaklı yazılır.
 
